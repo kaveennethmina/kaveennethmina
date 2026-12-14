@@ -59,12 +59,13 @@ Hi! I'm **K L Kaveen Nethmina**.
 
 ---
 
-
-## 🐍 Contribution Activity
+## 🌐 Network Activity
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="./network_activity_animation.gif"
+     width="100%"
+     alt="Network Animation"/>
 
 </div>
 
