@@ -60,21 +60,6 @@ Hi! I'm **K L Kaveen Nethmina**.
 ---
 
 
-### 💻 Programming Projects
-
-Small programming projects focused on improving coding and problem-solving skills.
-
-**Tech:** Python, Java, C, C#
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
-
-
 ## 🐍 Contribution Activity
 
 <div align="center">
