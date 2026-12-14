@@ -63,7 +63,7 @@ Hi! I'm **K L Kaveen Nethmina**.
 
 <div align="center">
 
-<img src="./network_activity_animation.gif"
+<img src="https://github.com/kaveennethmina/kaveennethmina/blob/main/all/network_activity_animation.gif"
      width="100%"
      alt="Network Animation"/>
 
