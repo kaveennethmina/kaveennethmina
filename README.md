@@ -59,22 +59,6 @@ Hi! I'm **K L Kaveen Nethmina**.
 
 ---
 
-## 🚀 Featured Projects
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Personal Portfolio
-
-A personal portfolio website showcasing my skills, education and projects.
-
-**Tech:** HTML, CSS, JavaScript
-
-</td>
-<td width="50%" valign="top">
 
 ### 💻 Programming Projects
 
@@ -90,21 +74,6 @@ Small programming projects focused on improving coding and problem-solving skill
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=00F7FF&icon_color=00F7FF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=00F7FF"/>
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&ring=00F7FF&fire=00F7FF&currStreakLabel=00F7FF"/>
-
-</div>
-
----
 
 ## 🐍 Contribution Activity
 
